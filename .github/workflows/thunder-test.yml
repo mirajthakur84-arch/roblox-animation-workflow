@@ -1,0 +1,20 @@
+
+name: Thunder EDlTS - Test Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Show runner information
+        run: |
+          echo "Thunder-EDITS cloud runner is working!"
+          python3 --version
+          df -h
+          free -h
+          
